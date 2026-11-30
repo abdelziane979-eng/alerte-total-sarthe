@@ -12,8 +12,8 @@
   "72650002": {
     "etats": {
       "sp95": "def",
-      "e10": "dispo",
-      "sp98": "dispo",
+      "e10": "temp",
+      "sp98": "temp",
       "gazole": "dispo"
     },
     "adresse": "RN 157 - LE RELAIS DE LA LANDE",
@@ -23,7 +23,7 @@
     "etats": {
       "sp95": "def",
       "e10": "temp",
-      "sp98": "temp",
+      "sp98": null,
       "gazole": "dispo"
     },
     "adresse": "RN 23 - AERODROME",
@@ -52,8 +52,8 @@
   "72220002": {
     "etats": {
       "sp95": "def",
-      "e10": "temp",
-      "sp98": "temp",
+      "e10": "dispo",
+      "sp98": "dispo",
       "gazole": "dispo"
     },
     "adresse": "LE SOLEIL",
@@ -62,7 +62,7 @@
   "72100012": {
     "etats": {
       "sp95": "def",
-      "e10": "temp",
+      "e10": "dispo",
       "sp98": "dispo",
       "gazole": "dispo"
     },
@@ -83,7 +83,7 @@
     "etats": {
       "sp95": "temp",
       "e10": "dispo",
-      "sp98": null,
+      "sp98": "temp",
       "gazole": "dispo"
     },
     "adresse": "44 Rue de Bonnétable",
@@ -118,16 +118,6 @@
     },
     "adresse": "Avenue de Verdun",
     "ville": "La Flèche"
-  },
-  "72470004": {
-    "etats": {
-      "sp95": "def",
-      "e10": "dispo",
-      "sp98": "temp",
-      "gazole": "dispo"
-    },
-    "adresse": "RN 23 - LES FOSSES",
-    "ville": "Champagné"
   },
   "72550002": {
     "etats": {
@@ -212,9 +202,9 @@
   "72000020": {
     "etats": {
       "sp95": "def",
-      "e10": "dispo",
+      "e10": "temp",
       "sp98": "temp",
-      "gazole": "dispo"
+      "gazole": "temp"
     },
     "adresse": "162, AVENUE BOLLEE",
     "ville": "Le Mans"
@@ -234,7 +224,7 @@
       "sp95": "temp",
       "e10": "temp",
       "sp98": "temp",
-      "gazole": "dispo"
+      "gazole": "temp"
     },
     "adresse": "110 -112 BLD DEMORIEUX",
     "ville": "Le Mans"
