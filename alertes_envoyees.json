@@ -123,5 +123,10 @@
     "ville": "Le Mans",
     "adresse": "44 Rue de Bonnétable",
     "derniere_alerte": "2026-11-26T14:04:08.324879"
+  },
+  "72470004": {
+    "ville": "Champagné",
+    "adresse": "RN 23 - LES FOSSES",
+    "derniere_alerte": "2026-12-04T07:19:19.461216"
   }
 }
