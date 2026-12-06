@@ -33,8 +33,8 @@
     "etats": {
       "sp95": "temp",
       "e10": "temp",
-      "sp98": "temp",
-      "gazole": "temp"
+      "sp98": "dispo",
+      "gazole": "dispo"
     },
     "adresse": "314 AV RHIN ET DANUBE",
     "ville": "Le Mans"
