@@ -33,7 +33,7 @@
     "etats": {
       "sp95": "temp",
       "e10": "temp",
-      "sp98": "dispo",
+      "sp98": "temp",
       "gazole": "dispo"
     },
     "adresse": "314 AV RHIN ET DANUBE",
@@ -231,9 +231,9 @@
   },
   "72100014": {
     "etats": {
-      "sp95": "temp",
-      "e10": "temp",
-      "sp98": "temp",
+      "sp95": null,
+      "e10": null,
+      "sp98": null,
       "gazole": "temp"
     },
     "adresse": "110 -112 BLD DEMORIEUX",
