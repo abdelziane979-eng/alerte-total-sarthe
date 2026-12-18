@@ -13,7 +13,7 @@
     "etats": {
       "sp95": "def",
       "e10": "dispo",
-      "sp98": "dispo",
+      "sp98": "temp",
       "gazole": "dispo"
     },
     "adresse": "RN 157 - LE RELAIS DE LA LANDE",
@@ -83,7 +83,7 @@
     "etats": {
       "sp95": "temp",
       "e10": "dispo",
-      "sp98": null,
+      "sp98": "dispo",
       "gazole": "dispo"
     },
     "adresse": "44 Rue de Bonnétable",
@@ -123,7 +123,7 @@
     "etats": {
       "sp95": "def",
       "e10": "dispo",
-      "sp98": "temp",
+      "sp98": null,
       "gazole": "dispo"
     },
     "adresse": "RN 23 - LES FOSSES",
@@ -172,7 +172,7 @@
   "72100004": {
     "etats": {
       "sp95": "def",
-      "e10": "temp",
+      "e10": "dispo",
       "sp98": "dispo",
       "gazole": "dispo"
     },
@@ -182,7 +182,7 @@
   "72350001": {
     "etats": {
       "sp95": "def",
-      "e10": "temp",
+      "e10": "dispo",
       "sp98": "dispo",
       "gazole": "dispo"
     },
@@ -224,7 +224,7 @@
       "sp95": "def",
       "e10": "dispo",
       "sp98": "dispo",
-      "gazole": "dispo"
+      "gazole": "temp"
     },
     "adresse": "9936 AVENUE DE TALHOUET",
     "ville": "Le Lude"
@@ -232,8 +232,8 @@
   "72100014": {
     "etats": {
       "sp95": "temp",
-      "e10": "temp",
-      "sp98": "temp",
+      "e10": null,
+      "sp98": null,
       "gazole": "dispo"
     },
     "adresse": "110 -112 BLD DEMORIEUX",
