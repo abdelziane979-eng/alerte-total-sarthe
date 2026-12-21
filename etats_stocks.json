@@ -34,7 +34,7 @@
       "sp95": "temp",
       "e10": "temp",
       "sp98": "temp",
-      "gazole": "temp"
+      "gazole": "dispo"
     },
     "adresse": "314 AV RHIN ET DANUBE",
     "ville": "Le Mans"
@@ -52,7 +52,7 @@
   "72220002": {
     "etats": {
       "sp95": "def",
-      "e10": "temp",
+      "e10": "dispo",
       "sp98": "temp",
       "gazole": "dispo"
     },
@@ -201,8 +201,8 @@
   },
   "72301001": {
     "etats": {
-      "sp95": null,
-      "e10": null,
+      "sp95": "temp",
+      "e10": "temp",
       "sp98": "temp",
       "gazole": "dispo"
     },
@@ -223,7 +223,7 @@
     "etats": {
       "sp95": "def",
       "e10": "dispo",
-      "sp98": "dispo",
+      "sp98": "temp",
       "gazole": "dispo"
     },
     "adresse": "9936 AVENUE DE TALHOUET",
@@ -233,7 +233,7 @@
     "etats": {
       "sp95": "temp",
       "e10": "temp",
-      "sp98": "dispo",
+      "sp98": "temp",
       "gazole": "dispo"
     },
     "adresse": "110 -112 BLD DEMORIEUX",
