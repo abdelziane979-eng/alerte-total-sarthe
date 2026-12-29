@@ -12,8 +12,8 @@
   "72650002": {
     "etats": {
       "sp95": "def",
-      "e10": "dispo",
-      "sp98": "dispo",
+      "e10": "temp",
+      "sp98": "temp",
       "gazole": "dispo"
     },
     "adresse": "RN 157 - LE RELAIS DE LA LANDE",
@@ -62,7 +62,7 @@
   "72100012": {
     "etats": {
       "sp95": "def",
-      "e10": "dispo",
+      "e10": "temp",
       "sp98": "temp",
       "gazole": "dispo"
     },
@@ -92,7 +92,7 @@
   "72130006": {
     "etats": {
       "sp95": "def",
-      "e10": "dispo",
+      "e10": "temp",
       "sp98": "dispo",
       "gazole": "dispo"
     },
@@ -102,8 +102,8 @@
   "72190004": {
     "etats": {
       "sp95": "def",
-      "e10": null,
-      "sp98": null,
+      "e10": "dispo",
+      "sp98": "dispo",
       "gazole": "dispo"
     },
     "adresse": "A11-AIRE SARTHE SARGE LE MANS NORD",
@@ -232,7 +232,7 @@
   "72100014": {
     "etats": {
       "sp95": "temp",
-      "e10": null,
+      "e10": "dispo",
       "sp98": "temp",
       "gazole": "dispo"
     },
